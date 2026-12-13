@@ -48,13 +48,13 @@ No coração do ecossistema atua a **Aeris v2.5 (Sentinel Core)**, uma inteligê
 A esteira de integração do Sentinel SecOps executa varreduras programadas e automações analíticas orquestradas pelo GitHub Actions:
 
 <!-- STATUS_START -->
-**Last Update:** 2026-12-13 05:27 (BRT)
+**Last Update:** 2026-12-13 20:25 (BRT)
 
 **Network Status:** ATTENTION
 
 **Critical CVEs Today:** 0
 
-**[Download Latest PDF Report](pdf_reports/Report_2026-12-13_05-27.pdf)**
+**[Download Latest PDF Report](pdf_reports/Report_2026-12-13_20-25.pdf)**
 
 **[View Minimal HTML Dashboard](index.html)**
 
